@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Temporal Reasoning for Clinical Guidelines
+message: If you use this software, please cite it as below.
+authors:
+  - family-names: Terenziani
+    given-names: Andrea
+    affiliation: Politecnico di Torino
+    email: andrea.terenziani.uni@gmail.com
+year: 2025
+license: MIT
