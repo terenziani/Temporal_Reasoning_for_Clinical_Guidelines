@@ -18,14 +18,19 @@ It implements a framework for temporal reasoning and optimization applied to cli
 - `optim_matrix_tests/` → Excel files containing optimized matrices resulting from temporal reasoning  
 - `src/linee_guida/services/regressione.py` → performs regression analyses on timing data
 ---
+
 ## Dependencies
+
 Install only the essential libraries:
-   ```bash
-   pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
 For full development environment:
-   ```bash
-   pip install -r requirements_dev.txt
+```bash
+pip install -r requirements_dev.txt
+```
+
 
 ## How to reproduce
 1. Clone the repository  
