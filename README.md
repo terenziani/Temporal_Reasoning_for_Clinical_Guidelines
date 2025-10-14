@@ -6,7 +6,7 @@ Reproducibility package by **Andrea Terenziani** (Politecnico di Torino, 2025).
 
 ## Overview
 This repository contains the reproducibility package for the project *Temporal Reasoning for Clinical Guidelines*.
-It implements a framework for temporal reasoning and optimization applied to clinical guideline data.
+It implements a framework for temporal reasoning applied to clinical guideline data.
 
 ---
 
