@@ -1,28 +1,17 @@
 linea_guida,persona,t0
-Dermato_opatia,Luca Ferrari,94
-Dermato_opatia,Matteo Bianchi,121
-Dermato_opatia,Luca Esposito,10
-Dermato_opatia,Giorgio Fontana,107
-Dermato_opatia,Laura Esposito,182
-Dermato_opatia,Anna Esposito,87
-Dermato_opatia,Sara Conti,15
-Dermato_opatia,Sara Colombo,196
-Dermato_opatia,Paolo Fontana,20
-Gastro_algia,Matteo Russo,50
-Gastro_algia,Matteo Bianchi,139
-Gastro_algia,Giorgio Esposito,165
-Gastro_algia,Marco Bianchi,102
-Gastro_algia,Matteo Romano,37
-Gastro_algia,Marco Conti,121
-Gastro_algia,Marco Rossi,126
-Gastro_algia,Matteo Rossi,13
-Gastro_algia,Matteo Fontana,182
-Onco_ite acuta,Anna Esposito,178
-Onco_ite acuta,Anna Ferrari,62
-Onco_ite acuta,Francesca Conti,48
-Onco_ite acuta,Laura Rossi,162
-Onco_ite acuta,Francesca Romano,46
-Onco_ite acuta,Francesca Esposito,105
-Onco_ite acuta,Matteo Rossi,59
-Onco_ite acuta,Marco Bianchi,63
-Onco_ite acuta,Laura Colombo,101
+Pulmo_oma,Laura Ferrari,3
+Pulmo_oma,Giorgio Bianchi,189
+Pulmo_oma,Anna Colombo,37
+Pulmo_oma,Paolo Fontana,39
+Dermato_osi,Laura Verdi,110
+Dermato_osi,Giulia Conti,145
+Dermato_osi,Francesca Fontana,73
+Dermato_osi,Matteo Conti,122
+Endo_emia,Luca Conti,131
+Endo_emia,Giorgio Rossi,57
+Endo_emia,Giorgio Conti,92
+Endo_emia,Paolo Rossi,179
+Gastro_ite cronica,Paolo Fontana,184
+Gastro_ite cronica,Giorgio Esposito,139
+Gastro_ite cronica,Laura Esposito,169
+Gastro_ite cronica,Sara Bianchi,71

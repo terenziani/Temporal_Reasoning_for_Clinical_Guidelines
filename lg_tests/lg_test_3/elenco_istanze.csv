@@ -1,28 +1,17 @@
 linea_guida,persona,t0
-Psycho_ite,Giorgio Ferrari,191
-Psycho_ite,Marco Russo,98
-Psycho_ite,Luca Colombo,188
-Psycho_ite,Paolo Esposito,70
-Psycho_ite,Marco Bianchi,71
-Psycho_ite,Luca Verdi,32
-Psycho_ite,Laura Rossi,193
-Psycho_ite,Marco Colombo,68
-Psycho_ite,Anna Fontana,169
-Hepato_anomalia,Giulia Bianchi,98
-Hepato_anomalia,Giorgio Russo,47
-Hepato_anomalia,Marco Russo,23
-Hepato_anomalia,Marco Conti,169
-Hepato_anomalia,Luca Russo,174
-Hepato_anomalia,Sara Colombo,130
-Hepato_anomalia,Francesca Ferrari,19
-Hepato_anomalia,Laura Romano,76
-Hepato_anomalia,Giorgio Romano,39
-Pulmo_ite cronica,Paolo Russo,30
-Pulmo_ite cronica,Paolo Verdi,114
-Pulmo_ite cronica,Francesca Colombo,25
-Pulmo_ite cronica,Francesca Ferrari,156
-Pulmo_ite cronica,Francesca Verdi,156
-Pulmo_ite cronica,Giulia Verdi,24
-Pulmo_ite cronica,Giorgio Bianchi,197
-Pulmo_ite cronica,Matteo Romano,4
-Pulmo_ite cronica,Luca Rossi,180
+Dermato_ite acuta,Sara Bianchi,24
+Dermato_ite acuta,Marco Ferrari,41
+Dermato_ite acuta,Luca Bianchi,104
+Dermato_ite acuta,Francesca Rossi,177
+Dermato_emia,Giulia Russo,113
+Dermato_emia,Matteo Fontana,109
+Dermato_emia,Laura Conti,146
+Dermato_emia,Laura Fontana,200
+Hepato_algia,Laura Romano,53
+Hepato_algia,Giulia Rossi,190
+Hepato_algia,Sara Russo,70
+Hepato_algia,Matteo Conti,15
+Psycho_opatia,Anna Fontana,65
+Psycho_opatia,Giorgio Bianchi,86
+Psycho_opatia,Laura Fontana,57
+Psycho_opatia,Paolo Fontana,152

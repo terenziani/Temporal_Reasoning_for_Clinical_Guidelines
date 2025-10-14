@@ -64,7 +64,7 @@ n_paz_per_lg=[4,5]                          #es: [6,1,3]
 n_azioni_per_lg=[ [7,5], [4,8,3]  ]         #es: [[4,7], [5,4,7,6],[1,3,1]]
 '''
 
-
+'''
 n_test = 4
 n_lg_per_test = [3,3,3,3]
 n_paz_per_lg = [2,2,2,2]
@@ -77,6 +77,7 @@ n_azioni_per_lg = [[x + 6 for x in sub] for sub in n_azioni_per_lg]
 print(n_lg_per_test)
 print(n_paz_per_lg)
 print(n_azioni_per_lg)
+'''
 
 
 '''
@@ -96,6 +97,13 @@ print(n_lg_per_test)
 print(n_paz_per_lg)
 print(n_azioni_per_lg)
 '''
+
+n_lg_=4
+n_test = 10
+n_lg_per_test = list(n_lg_*np.ones(n_test))
+n_paz_per_lg = list(n_lg_*np.ones(n_test))
+n_azioni_per_lg = [[4,4,4,4] for _ in range(n_test)]
+
 
 
 genera_test(n_test=n_test, n_lg_per_test=n_lg_per_test,n_azioni_per_lg=n_azioni_per_lg,n_paz_per_lg=n_paz_per_lg)
