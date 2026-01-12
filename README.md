@@ -13,10 +13,19 @@ It implements a framework for temporal reasoning and optimization applied to cli
 ## Repository structure
 - `src/linee_guida/_crea_test_.py` → generates test data and guideline matrices (saved in `lg_tests/`)  
 - `src/linee_guida/_crea_queries.py` → generates queries
-- `total_times/` → JSON files with temporal reasoning times for tests (main reproducibility focus)  
-- `total_times_queries/` → JSON files with query timing results (main reproducibility focus)  
 - `optim_matrix_tests/` → Excel files containing optimized matrices resulting from temporal reasoning  
 - `src/linee_guida/services/regressione.py` → performs regression analyses on timing data
+
+TOTAL MINIMAL NETWORK APPROACH
+- `total_times/` → JSON files with temporal reasoning times for tests (main reproducibility focus)  
+- `total_times_queries/` → JSON files with query timing results (main reproducibility focus)  
+
+SCM-MN APPROACH
+- `src/linee_guida/test_totalMN_vs_SCMMN.py` → creates SCMMN, evaluates times for creation, storage and addition of patients
+- `src/linee_guida/test_aggiunta_paziente_SCMMN.py` → evaluates SCMMN and times for addition of a constraint
+- `SCMMN_results/` → all results from SCM-MN approach
+- `_test_results_SCMMN_VS_TOTALMN/` → results organized by the "Singly-Connected Multiple Minimal Networks for Efficient Temporal Reasoning
+				      about Multiple Clinical Guideline Instantiations" paper test's order
 ---
 
 ## Dependencies

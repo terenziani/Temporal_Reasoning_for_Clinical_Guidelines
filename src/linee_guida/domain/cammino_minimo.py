@@ -190,9 +190,17 @@ class cammino_minimo:
         self.adiax_matrix=matrix.copy()
     
     
-    def optimize(self)  :  
+    def optimize(self,stampa_adiax_matrix=0)  :          
+        
         #Ottimizzo con Floyd Warshall
         matrice=self.adiax_matrix.copy()
+        if stampa_adiax_matrix==1:
+            print("=== ADIAX MATRIX (INPUT A FLOYD-WARSHALL) ===")
+            pretty_print_tensor(
+                self.adiax_matrix,
+                labels=None,
+                titolo="Adiax matrix (prima di Floyd-Warshall)"
+            )
         self.optim_matrix, self.time_to_optimize = floyd_warshall(matrice)
        
         
