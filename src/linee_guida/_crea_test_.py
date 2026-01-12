@@ -49,12 +49,12 @@ dizionario_download_times = _load_defaultdict_list(DOWNLOAD_PATH)
 dizionario_optim_times    = _load_defaultdict_list(OPTIMIZE_PATH)
 dizionario_store_times    = _load_defaultdict_list(STORE_PATH)
 
-'''
+
 n_test= 1                                   #es: 3
-n_lg_per_test=[3]                         #es: [2,4,3]
-n_paz_per_lg=[10]                          #es: [6,1,3]
-n_azioni_per_lg=[ [10,10,10]  ]         #es: [[4,7], [5,4,7,6],[1,3,1]]
-'''
+n_lg_per_test=[1]                         #es: [2,4,3]
+n_paz_per_lg=[17]                          #es: [6,1,3]
+n_azioni_per_lg=[ [10]  ]         #es: [[4,7], [5,4,7,6],[1,3,1]]
+
 
 
 '''
@@ -97,13 +97,13 @@ print(n_lg_per_test)
 print(n_paz_per_lg)
 print(n_azioni_per_lg)
 '''
-
+'''
 n_lg_=4
 n_test = 10
 n_lg_per_test = list(n_lg_*np.ones(n_test))
 n_paz_per_lg = list(n_lg_*np.ones(n_test))
 n_azioni_per_lg = [[4,4,4,4] for _ in range(n_test)]
-
+'''
 
 
 genera_test(n_test=n_test, n_lg_per_test=n_lg_per_test,n_azioni_per_lg=n_azioni_per_lg,n_paz_per_lg=n_paz_per_lg)
@@ -128,12 +128,19 @@ print(n_test, n_lg_per_test,n_azioni_per_lg,n_paz_per_lg)
 for i in range(0,n_test):
     
     numero_nodi_del_test_corrente=calcola_numero_nodi(lista_n_azioni_per_lg=n_azioni_per_lg[i],int_numero_pazienti_per_lg=n_paz_per_lg[i])    
-    
+    print(numero_nodi_del_test_corrente)
     #download
     _tic=  perf_counter()
 
     dictionary = leggi_cartella_lg(f"lg_tests/lg_test_{i}") 
     list_lg,list_names,list_t0= leggi_elenco_istanze(f"lg_tests/lg_test_{i}")
+    
+    print(f'list_lg={list_lg}')
+    print(f'list_names={list_names}')
+    print(f'list_t0={list_t0}')
+    for lg_name, (labels, _) in dictionary.items():
+        print(f"Linea guida dentro dictionary (chiave): {lg_name}")
+        print(f'labels dentro a dictionary{labels}')
 
     time_download= perf_counter()- _tic
 
@@ -143,6 +150,7 @@ for i in range(0,n_test):
         list_names_persone=list_names,
         list_t0=list_t0)
     
+    #print(labels)
 
     #upload file con matrice ottima
     _tac=  perf_counter()
@@ -170,6 +178,6 @@ _save_defaultdict_list(OPTIMIZE_PATH, dizionario_optim_times)
 _save_defaultdict_list(STORE_PATH, dizionario_store_times)
 
 
-'''
-pretty_print_tensor(M=elenco_optim_matrix[0], labels=elenco_labels[0], titolo="")
-'''
+# '''
+# pretty_print_tensor(M=elenco_optim_matrix[0], labels=elenco_labels[0], titolo="")
+# '''
